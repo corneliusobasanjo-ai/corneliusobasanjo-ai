@@ -11,7 +11,7 @@
 
 ---
 
-## 📌 Featured project
+## 📌 Featured projects
 
 ### [Malaria Detection from Blood-Smear Images Using Deep Learning](https://github.com/corneliusobasanjo-ai/malaria-detection-cnn)
 A compact custom CNN that classifies red blood cells as parasitized or uninfected, built for offline use in low-resource clinics.
@@ -21,6 +21,15 @@ A compact custom CNN that classifies red blood cells as parasitized or uninfecte
 | **98.35%** | **97.62%** | **99.06%** | **2.6 MB** (22× smaller than VGG16) |
 
 `Python` `TensorFlow/Keras` `OpenCV` `CNN` `Computer Vision` `Data Augmentation` `Transfer Learning`
+
+### [Boston House Price Prediction: Regression & Price-Driver Analysis](https://github.com/corneliusobasanjo-ai/boston-house-price-regression)
+A statistically validated linear regression model that predicts house prices and measures what drives them, turned into recommendations for developers, investors and planners.
+
+| Test R² | Test MAPE | Cross-validated R² | Top price driver |
+|:---:|:---:|:---:|:---:|
+| **0.744** | **12.4%** | **0.753** | **Neighbourhood socioeconomics (−56%)** |
+
+`Python` `statsmodels` `scikit-learn` `Regression` `EDA` `Feature Engineering` `Statistical Inference`
 
 ---
 
